@@ -1,39 +1,53 @@
-# 👋 Hi, I’m Ashesh Chaturvedi
+# Hi, I'm Ashesh
 
-I’m an undergraduate **Computer Science (Cybersecurity)** student at **UOWD**, passionate about **cryptography**, **penetration testing**, and **secure software design**.  
-My [GitHub](https://github.com/your-github-username) showcases projects where I’ve combined theory and practice across programming, algorithms, and security.
+**Computer Science (Cybersecurity) Undergraduate**  
+**CompTIA Security+ Certified**  
+**Dubai, UAE**
 
----
+I'm a cybersecurity student with a strong interest in network security, vulnerability analysis, cryptography, and secure systems. I enjoy learning how systems work internally and applying that knowledge through hands-on projects, labs, and challenges.
 
-## 🔐 What I Do
-- Build and explore **encryption tools** (RSA, modular arithmetic, AES basics)  
-- Analyze **risks and vulnerabilities** using Python and security tools (Nmap, Wireshark, Burp Suite)  
-- Design **data-driven apps** in Java, Python, and C++ with real-world APIs and GUIs  
-- Work on **CTFs** (picoCTF) and virtual internships (Deloitte Cybersecurity on Forage)  
+This GitHub contains a mix of cybersecurity projects, programming assignments, and general IT/software projects that reflect my learning journey.
 
----
+## Areas of Interest
 
-## 🛠️ Tech Stack
-- **Languages**: Python, C++, Java, SQL  
-- **Security Tools**: Nmap, Wireshark, Burp Suite (beginner), OpenSSL  
-- **Concepts**: Cryptography, data structures & algorithms, databases  
+* Cybersecurity fundamentals (offensive & defensive)
+* Network scanning and service enumeration
+* Vulnerability assessment and CVE awareness
+* Cryptography and secure algorithms
+* Linux systems and security tooling
+* Problem solving through coding and CTFs
 
----
+## Technical Skills
 
-## 🚀 Selected Projects
-- **🔑 RSA Encryption Tool** – Implemented RSA keygen, encryption/decryption, brute-force analysis  
-- **📊 Risk Score Calculator** – GUI-based tool modeling vulnerabilities and antivirus strength  
-- **🌍 Real-time Earthquake Viewer** – Java Swing app fetching live USGS earthquake data  
-- **🧬 DNA Structure Analysis** – C++ algorithms for pattern detection in genomic sequences  
-- **🎵 Spotify-like SQL Platform** – Database project with queries for songs, artists, and rankings  
+* **Languages:** Python, C++, Java, SQL
+* **Operating Systems:** Linux (Kali, Parrot OS, Arch), Windows
+* **Security Tools:** Nmap, Burp Suite, Metasploit (basic), Nikto, OSINT tools
+* **Other Tools:** Git, GitHub, VirtualBox, Linux CLI
 
----
+## Highlighted Projects
 
-## ⚡ Current Focus
-- Preparing for **CompTIA Security+** certification  
-- Strengthening **penetration testing** skills  
+Some of the projects you'll find here include:
 
----
+* **Automated Network Vulnerability Scanner** – A Python tool that automates Nmap scanning, parses XML output, and calculates a basic risk score using a simple GUI.
+* **RSA Cryptosystem Implementation** – A from-scratch implementation of RSA to understand key generation, encryption, and decryption.
+* **Password Hash Identifier** – A CLI tool that identifies common password hash formats using structure, prefixes, and length analysis.
 
-## 📜 License
-All projects are licensed under the MIT License – see the [LICENSE](LICENSE) file in each repository for details.
+More projects are available across cybersecurity, software development, and general IT domains.
+
+## Learning & Practice
+
+* Built and maintained a personal home security lab using virtual machines
+* Participated in CTF challenges (web, crypto, reverse engineering, forensics)
+* Completed online coursework from Stanford, Harvard, and UC San Diego
+* Focused on ethical and responsible security practices
+
+## Current Goals
+
+* Continue strengthening cybersecurity fundamentals
+* Gain real-world exposure through internships or entry-level roles
+* Learn more about SOC operations, security analysis, and secure system design
+
+## Connect With Me
+
+* **LinkedIn:** https://linkedin.com/in/ashesh-chaturvedi
+* **GitHub:** You're already here
