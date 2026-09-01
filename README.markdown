@@ -1,53 +1,65 @@
-# Hi, I'm Ashesh
+Ashesh 
 
-**Computer Science (Cybersecurity) Undergraduate**  
-**CompTIA Security+ Certified**  
-**Dubai, UAE**
+Cybersecurity Undergraduate | eJPT | CompTIA Security+
 
-I'm a cybersecurity student with a strong interest in network security, vulnerability analysis, cryptography, and secure systems. I enjoy learning how systems work internally and applying that knowledge through hands-on projects, labs, and challenges.
+I’m a Cybersecurity undergraduate at the University of Wollongong in Dubai, currently building practical skills across cybersecurity, application security, and penetration testing.
 
-This GitHub contains a mix of cybersecurity projects, programming assignments, and general IT/software projects that reflect my learning journey.
+I recently earned the eJPT (Junior Penetration Tester) certification and hold CompTIA Security+. I use this GitHub to document my hands-on learning, security projects, CTF work, and technical experiments.
 
-## Areas of Interest
+Areas of Interest
 
-* Cybersecurity fundamentals (offensive & defensive)
-* Network scanning and service enumeration
-* Vulnerability assessment and CVE awareness
-* Cryptography and secure algorithms
-* Linux systems and security tooling
-* Problem solving through coding and CTFs
+Application Security and Web Security
+Vulnerability Assessment and Penetration Testing
+Network Security and Service Enumeration
+Security Automation with Python
+Security Monitoring and Analysis
+SQL and Relational Databases
+Technical Skills
 
-## Technical Skills
+Cybersecurity: Vulnerability Assessment, Penetration Testing, Application Security, Security Monitoring
 
-* **Languages:** Python, C++, Java, SQL
-* **Operating Systems:** Linux (Kali, Parrot OS, Arch), Windows
-* **Security Tools:** Nmap, Burp Suite, Metasploit (basic), Nikto, OSINT tools
-* **Other Tools:** Git, GitHub, VirtualBox, Linux CLI
+Application Security: Web Security, SQL Injection, XSS, HTTP/HTTPS, Secure Coding Fundamentals
 
-## Highlighted Projects
+Networking: TCP/IP, DNS, Network Scanning, Service Enumeration
 
-Some of the projects you'll find here include:
+Tools: Nmap, Burp Suite, Metasploit, Nikto, Kali Linux, Parrot OS, VirtualBox, Git/GitHub
 
-* **Automated Network Vulnerability Scanner** – A Python tool that automates Nmap scanning, parses XML output, and calculates a basic risk score using a simple GUI.
-* **RSA Cryptosystem Implementation** – A from-scratch implementation of RSA to understand key generation, encryption, and decryption.
-* **Password Hash Identifier** – A CLI tool that identifies common password hash formats using structure, prefixes, and length analysis.
+Programming & Databases: Python, C++, SQL, SQLite, MySQL, PostgreSQL
 
-More projects are available across cybersecurity, software development, and general IT domains.
+Featured Work
 
-## Learning & Practice
+Penetration Testing Write-ups
+7 hands-on write-ups covering reconnaissance, enumeration, exploitation, and privilege escalation across Windows/Linux environments.
 
-* Built and maintained a personal home security lab using virtual machines
-* Participated in CTF challenges (web, crypto, reverse engineering, forensics)
-* Completed online coursework from Stanford, Harvard, and UC San Diego
-* Focused on ethical and responsible security practices
+Automated Vulnerability Scanner
+Python/Tkinter tool integrating Nmap service detection and vulnerability scripts, XML parsing, and a custom 0–100 risk-scoring system.
 
-## Current Goals
+Password Hash Identifier
+Python utility supporting identification of 15+ common password, Unix, database, and raw hash formats using structural characteristics.
 
-* Continue strengthening cybersecurity fundamentals
-* Gain real-world exposure through internships or entry-level roles
-* Learn more about SOC operations, security analysis, and secure system design
+SQL Database Projects
+Relational database projects covering schema design, primary and foreign keys, joins, aggregation, and analytical SQL queries.
 
-## Connect With Me
+Certifications
 
-* **LinkedIn:** https://linkedin.com/in/ashesh-chaturvedi
-* **GitHub:** You're already here
+eJPT (eLearnSecurity Junior Penetration Tester) — INE, 2026
+CompTIA Security+ (SY0-701) — CompTIA, 2025
+Education
+
+Bachelor of Computer Science (Cybersecurity)
+University of Wollongong in Dubai
+Expected 2028
+
+High Distinction in Programming Fundamentals (Python) and Advanced Programming (C++).
+
+Currently Seeking
+
+I’m currently seeking a cybersecurity internship where I can apply my technical foundation, learn from experienced security professionals, and gain practical industry experience.
+
+I’m particularly interested in opportunities involving cybersecurity, application security, vulnerability assessment, penetration testing, and security operations.
+
+Contact
+
+LinkedIn: https://www.linkedin.com/in/ashesh-chaturvedi-8358103a2/
+Email: YOUR-EMAIL
+
