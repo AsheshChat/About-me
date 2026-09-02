@@ -49,8 +49,8 @@ Relational database projects covering schema design, primary and foreign keys, j
 
 ## Certifications
 
-- **eJPT** (eLearnSecurity Junior Penetration Tester) — INE, 2026
-- **CompTIA Security+** (SY0-701) — CompTIA, 2025
+- **eJPT** (eLearnSecurity Junior Penetration Tester) — INE,Aug 2026
+- **CompTIA Security+** (SY0-701) — CompTIA,Dec 2025
 
 ---
 
