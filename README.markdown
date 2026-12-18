@@ -1,75 +1,46 @@
-# Ashesh
+# Hi, I'm Ashesh Chaturvedi 
 
-**Cybersecurity Undergraduate | eJPT | CompTIA Security+**
+Cybersecurity Undergraduate at the University of Wollongong in Dubai 
+eJPT | CompTIA Security+ 
+Interested in Application Security, Penetration Testing and Web3 Infrastructure.
 
-I'm a Cybersecurity undergraduate at the University of Wollongong in Dubai, currently building practical skills across cybersecurity, application security, and penetration testing.
+## About Me
 
-I recently earned the **eJPT (Junior Penetration Tester)** certification and hold **CompTIA Security+**. I use this GitHub to document my hands-on learning, security projects, CTF work, and technical experiments.
+I'm a cybersecurity student interested in understanding how systems, networks and decentralised technologies work — and how to secure them.
 
----
+My hands-on experience includes penetration-testing labs, vulnerability assessment, security automation and self-hosted Web3 infrastructure.
 
-## Areas of Interest
-
-- Application Security and Web Security
-- Vulnerability Assessment and Penetration Testing
-- Network Security and Service Enumeration
-- Security Automation with Python
-- Security Monitoring and Analysis
-- SQL and Relational Databases
-
----
+I'm continuously learning, building practical projects and exploring opportunities across cybersecurity and Web3.
 
 ## Technical Skills
 
-| Category | Skills |
-|----------|--------|
-| **Cybersecurity** | Vulnerability Assessment, Penetration Testing, Application Security, Security Monitoring |
-| **Application Security** | Web Security, SQL Injection, XSS, HTTP/HTTPS, Secure Coding Fundamentals |
-| **Networking** | TCP/IP, DNS, Network Scanning, Service Enumeration |
-| **Tools** | Nmap, Burp Suite, Metasploit, Nikto, Kali Linux, Parrot OS, VirtualBox, Git/GitHub |
-| **Programming & Databases** | Python, C++, SQL, SQLite, MySQL, PostgreSQL |
+- **Programming:** Python, C++, SQL
+- **Cybersecurity:** Penetration Testing, Application Security, Vulnerability Assessment, Network Security
+- **Tools:** Nmap, Burp Suite, Metasploit, Kali Linux, VirtualBox
+- **Web3:** DePIN, Node Operations, Nostr Relay, BTCPay Server, Testnet Operations
+- **Networking:** TCP/IP, DNS, Network Scanning, Service Enumeration
 
----
+## Featured Projects
 
-## Featured Work
-
-### Penetration Testing Write-ups
-7 hands-on write-ups covering reconnaissance, enumeration, exploitation, and privilege escalation across Windows/Linux environments.
-
-### Automated Vulnerability Scanner
-Python/Tkinter tool integrating Nmap service detection and vulnerability scripts, XML parsing, and a custom 0–100 risk-scoring system.
-
-### Password Hash Identifier
-Python utility supporting identification of 15+ common password, Unix, database, and raw hash formats using structural characteristics.
-
-### SQL Database Projects
-Relational database projects covering schema design, primary and foreign keys, joins, aggregation, and analytical SQL queries.
-
----
+- **Automated Vulnerability Scanner** – Python/Tkinter tool integrating Nmap service detection, vulnerability scripts and custom risk scoring.
+- **Password Hash Identifier** – Python utility for identifying common password hash formats.
+- **Nostr Relay** – Self-hosted decentralised infrastructure deployment.
+- **BTCPay Server** – Self-hosted, non-custodial cryptocurrency payment infrastructure.
+- **Penetration Testing Labs** – Windows/Linux security labs, exploitation and privilege escalation practice.
 
 ## Certifications
 
-- **eJPT** (eLearnSecurity Junior Penetration Tester) — INE,Aug 2026
-- **CompTIA Security+** (SY0-701) — CompTIA,Dec 2025
+- eJPT – INE
+- CompTIA Security+ (SY0-701)
 
----
+## Currently Exploring
 
-## Education
+- Smart Contract Security
+- Solidity and Foundry
+- Blockchain Infrastructure
+- Application Security and Penetration Testing
 
-**Bachelor of Computer Science (Cybersecurity)**
-University of Wollongong in Dubai — Expected 2028
+## Connect With Me
 
-- High Distinction in Programming Fundamentals (Python) and Advanced Programming (C++)
-
----
-
-## Currently Seeking
-
-I'm currently seeking a **cybersecurity internship** where I can apply my technical foundation, learn from experienced security professionals, and gain practical industry experience.
-
-I'm particularly interested in opportunities involving cybersecurity, application security, vulnerability assessment, penetration testing, and security operations.
-
----
-
-🔗 **LinkedIn:** [ashesh-chaturvedi](https://www.linkedin.com/in/ashesh-chaturvedi-8358103a2/)   
-
+- LinkedIn: https://www.linkedin.com/in/ashesh-chaturvedi-8358103a2/
+- Email: asheshchat@gmail.com
